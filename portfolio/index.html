@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+    <style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #FFF4F7;
+    color: #2E2E2E;
+}
+header {
+    background: #D6336C;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    transition: background 0.3s ease;
+}
+header:hover {
+    background: #A61E4D;
+}
+nav {
+    background: #A61E4D;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+nav a:hover {
+    color: #FFE2EC;
+    text-decoration: underline;
+}
+section {
+    padding: 40px;
+    max-width: 900px;
+    margin: auto;
+    animation: fadeIn 0.8s ease;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+h2 {
+    color: #D6336C;
+    margin-bottom: 10px;
+}
+.skills-list, .education-list, .project {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(214, 51, 108, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.skills-list:hover, .education-list:hover, .project:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 14px rgba(214, 51, 108, 0.25);
+}
+.project a {
+    color: #A61E4D;
+    font-weight: bold;
+}
+#home img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    display: block;
+    margin: auto;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(214, 51, 108, 0.3);
+    transition: transform 0.3s ease;
+}
+#home img:hover {
+    transform: scale(1.05);
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #D6336C;
+    color: white;
+    margin-top: 40px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Welcome to My Website</h1>
+    <!--<p>Showcasing my journey, skills, and work</p>-->
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#education">Education & Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <img src="Screenshot 2025-11-11 191525.png" alt="My Photo" style="width:180px;height:180px;border-radius:50%;display:block;margin:auto;margin-bottom:20px;">
+    <h2>Home</h2>
+    <p>Hello! I'm KIRTI SAKHUJA, Welcome to my space. I’m learning, building, messing up, trying again—and sharing parts of that journey here</p>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>Hey! I’m Kirti, and still figuring out where I’m headed—but I love creating things that feel “me.” I’m into tech, storytelling, late-night ideas, dancing and collecting experiences that turn into memories. This website is just my space to put it all together.</p>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+
+    <!-- College Block -->
+    <div class="education-card">
+        <div class="edu-text">
+            <h3>🎓 B.Tech – Computer Science Engineering</h3>
+            <p><strong>Delhi Technological University (DTU)</strong></p>
+            <p>2025 – 2029</p>
+        </div>
+        <img src="dtu photo.webp" alt="College Photo" class="edu-img-side">
+    </div>
+
+    <!-- 12th Class Block -->
+    <div class="education-card">
+        <div class="edu-text">
+            <h3>🏫 Class 12th – CBSE</h3>
+            <p><strong>Holy Innocents Public School</strong></p>
+            <p>Completed: 2024</p>
+            <p>Stream: Science (PCM)</p>
+        </div>
+        <img src="hips.jpg" alt="Class 12 School Photo" class="edu-img-side">
+    </div>
+
+    <!-- 10th Class Block -->
+    <div class="education-card">
+        <div class="edu-text">
+            <h3>🏫 Class 10th – CBSE</h3>
+            <p><strong>St. Peter's Convent School</strong></p>
+            <p>Completed: 2022</p>
+        </div>
+        <img src="school-building.jpg" alt="Class 10 School Photo" class="edu-img-side">
+    </div>
+
+    <style>
+        .education-card {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(214, 51, 108, 0.15);
+            transition: 0.3s ease;
+            gap: 20px;
+            border-left: 4px solid #D6336C;
+        }
+
+        .education-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 14px rgba(214, 51, 108, 0.25);
+        }
+
+        .edu-text {
+            flex: 1;
+        }
+
+        .edu-img-side {
+            width: 180px;
+            height: 130px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(214, 51, 108, 0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .edu-img-side:hover {
+            transform: scale(1.05);
+        }
+    </style>
+
+    <h2>Skills</h2>
+    <div class="skills-list">
+        <ul>
+            <li>HTML, CSS</li>
+            <li>C Programming</li>
+            <li>Problem-Solving</li>
+            <li>Dancing</li>
+            <li>Acting</li>
+        </ul>
+    </div>
+</section>
+
+
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>1. SIH Project Website</h3>
+        <p>A responsive and clean website designed to showcase my sih project</p>
+        <a href="sihpage.html">View Project</a>
+    </div>
+
+    <div class="project">
+        <h3>2. web designig course </h3>
+        <p>This site was made as a project to describe what does a webd course is like</p>
+        <a href="lab2.html">Try it here</a>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Information</h2>
+    <p><strong>Contact:</strong>+91 8851380291</p>
+    <p><strong>Email:</strong> kirtisakhuja25@gmail.com</p>
+    <p><strong>Location:</strong> New Delhi, India</p>
+</section>
+
+<footer>
+    <p>© 2025 Your Name | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
